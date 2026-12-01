@@ -48195,6 +48195,9 @@ public:
   [[nodiscard]] JsonView challenge_wins_5_kit_basic_solo_troll() const { return at("challenge_wins_5_kit_basic_solo_troll"); }
   [[nodiscard]] JsonView heads_special_kit_basic_solo_pharaoh() const { return at("heads_special_kit_basic_solo_pharaoh"); }
   [[nodiscard]] JsonView challenge_wins_4_kit_attacking_team_scout() const { return at("challenge_wins_4_kit_attacking_team_scout"); }
+  [[nodiscard]] JsonView challenge_attempts_0() const { return at("challenge_attempts_0"); }
+  [[nodiscard]] JsonView challenge_attempts_0_kit_attacking_team_scout() const { return at("challenge_attempts_0_kit_attacking_team_scout"); }
+  [[nodiscard]] JsonView challenge_attempts_0_solo() const { return at("challenge_attempts_0_solo"); }
 };
 
 class PlayerResponsePlayerStatsTrueCombat : public JsonView {
