@@ -1941,6 +1941,8 @@ class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025SneakySanta;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025HolidayShopping;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025Megagift;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025;
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026HappyHolidays;
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas;
 class PlayerResponsePlayerStatsBedwarsSeasonal;
 class PlayerResponsePlayerStatsBedwarsBoon;
@@ -3571,6 +3573,8 @@ class PlayerResponsePlayerSeasonalChristmas2025AdventRewards;
 class PlayerResponsePlayerSeasonalChristmas2025Levelling;
 class PlayerResponsePlayerSeasonalChristmas2025Baking;
 class PlayerResponsePlayerSeasonalChristmas2025;
+class PlayerResponsePlayerSeasonalChristmas2026Levelling;
+class PlayerResponsePlayerSeasonalChristmas2026;
 class PlayerResponsePlayerSeasonalChristmas;
 class PlayerResponsePlayerSeasonalEaster2022;
 class PlayerResponsePlayerSeasonalEaster2023Levelling;
@@ -62233,11 +62237,27 @@ public:
   [[nodiscard]] JsonView talked_to_npc() const { return at("talked_to_npc"); }
 };
 
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026HappyHolidays : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView progression() const { return at("progression"); }
+  [[nodiscard]] JsonView claimed() const { return at("claimed"); }
+};
+
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026HappyHolidays happy_holidays() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026HappyHolidays>("happy_holidays"); }
+};
+
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas : public JsonView {
 public:
   using JsonView::JsonView;
 
   [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025 _2025() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025>("2025"); }
+  [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026 _2026() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026>("2026"); }
 };
 
 class PlayerResponsePlayerStatsBedwarsSeasonal : public JsonView {
@@ -75339,6 +75359,7 @@ public:
   [[nodiscard]] JsonView easter_guide_2026() const { return at("easter_guide_2026"); }
   [[nodiscard]] JsonView summer_guide_2026() const { return at("summer_guide_2026"); }
   [[nodiscard]] JsonView halloween_guide_2026() const { return at("halloween_guide_2026"); }
+  [[nodiscard]] JsonView christmas_guide_2026() const { return at("christmas_guide_2026"); }
 };
 
 class PlayerResponsePlayerStatsMainLobbyDiscoveredZones : public JsonView {
@@ -88082,6 +88103,20 @@ public:
   [[nodiscard]] JsonView completed_holiday_quests() const { return at("completed_holiday_quests"); }
 };
 
+class PlayerResponsePlayerSeasonalChristmas2026Levelling : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView experience() const { return at("experience"); }
+};
+
+class PlayerResponsePlayerSeasonalChristmas2026 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026Levelling levelling() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026Levelling>("levelling"); }
+};
+
 class PlayerResponsePlayerSeasonalChristmas : public JsonView {
 public:
   using JsonView::JsonView;
@@ -88091,6 +88126,7 @@ public:
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2023 _2023() const { return object_at<PlayerResponsePlayerSeasonalChristmas2023>("2023"); }
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2024 _2024() const { return object_at<PlayerResponsePlayerSeasonalChristmas2024>("2024"); }
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2025 _2025() const { return object_at<PlayerResponsePlayerSeasonalChristmas2025>("2025"); }
+  [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026 _2026() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026>("2026"); }
 };
 
 class PlayerResponsePlayerSeasonalEaster2022 : public JsonView {
