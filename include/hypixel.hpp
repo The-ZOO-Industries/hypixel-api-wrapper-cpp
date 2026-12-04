@@ -4185,12 +4185,12 @@ class AchievementsResponseAchievementsBuildbattleTiered;
 class AchievementsResponseAchievementsBuildbattle;
 class AchievementsResponseAchievementsChristmas2017OneTimeGREEDINCARNATE;
 class AchievementsResponseAchievementsChristmas2017OneTimeSNOWBALLSNIPER;
-class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025;
 class AchievementsResponseAchievementsChristmas2017OneTimeRUSH;
 class AchievementsResponseAchievementsChristmas2017OneTimeHOLIDAYMIRACLE;
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2026;
 class AchievementsResponseAchievementsChristmas2017OneTimeBOUNCYCASTLE;
 class AchievementsResponseAchievementsChristmas2017OneTimePRESENTPRIORITIES;
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025;
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2026;
 class AchievementsResponseAchievementsChristmas2017OneTimeLEGENDARY;
 class AchievementsResponseAchievementsChristmas2017OneTimeSNOWPROBLEM;
 class AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASQUEST;
@@ -4235,36 +4235,39 @@ class AchievementsResponseAchievementsChristmas2017OneTimeFREEZEDONTMOVE;
 class AchievementsResponseAchievementsChristmas2017OneTimeICESPREADER;
 class AchievementsResponseAchievementsChristmas2017OneTimeMELTINGKILLER;
 class AchievementsResponseAchievementsChristmas2017OneTimeSHARINGISCARING;
-class AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS;
-class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA;
-class AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS;
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2020;
-class AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER;
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2021;
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021;
-class AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY;
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020;
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2024;
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025;
 class AchievementsResponseAchievementsChristmas2017OneTimeSECRETESTSANTA;
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2022;
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2023;
-class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018;
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019;
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2019;
 class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2023;
 class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2022;
 class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS;
-class AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER;
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025;
 class AchievementsResponseAchievementsChristmas2017OneTimeVERYMERRYBINGO;
 class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2024;
+class AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS;
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA;
+class AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS;
+class AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER;
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021;
+class AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY;
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020;
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018;
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019;
+class AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER;
 class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2018;
 class AchievementsResponseAchievementsChristmas2017OneTime;
 class AchievementsResponseAchievementsChristmas2017TieredBESTPRESENTS;
-class AchievementsResponseAchievementsChristmas2017TieredADVENT2025;
 class AchievementsResponseAchievementsChristmas2017TieredPRESENTCOLLECTOR;
 class AchievementsResponseAchievementsChristmas2017TieredSANTASAYSROUNDS;
 class AchievementsResponseAchievementsChristmas2017TieredNOCHRISTMAS;
 class AchievementsResponseAchievementsChristmas2017TieredPROTEGE;
+class AchievementsResponseAchievementsChristmas2017TieredADVENT2026;
+class AchievementsResponseAchievementsChristmas2017TieredADVENT2025;
 class AchievementsResponseAchievementsChristmas2017TieredADVENT2024;
 class AchievementsResponseAchievementsChristmas2017TieredADVENT2023;
 class AchievementsResponseAchievementsChristmas2017TieredADVENT2022;
@@ -96392,16 +96395,6 @@ public:
   [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
-class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025 : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
-};
-
 class AchievementsResponseAchievementsChristmas2017OneTimeRUSH : public JsonView {
 public:
   using JsonView::JsonView;
@@ -96420,6 +96413,15 @@ public:
   [[nodiscard]] JsonView name() const { return at("name"); }
   [[nodiscard]] JsonView description() const { return at("description"); }
   [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2026 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
 };
 
 class AchievementsResponseAchievementsChristmas2017OneTimeBOUNCYCASTLE : public JsonView {
@@ -96442,14 +96444,13 @@ public:
   [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025 : public JsonView {
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2026 : public JsonView {
 public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView points() const { return at("points"); }
   [[nodiscard]] JsonView name() const { return at("name"); }
   [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
 class AchievementsResponseAchievementsChristmas2017OneTimeLEGENDARY : public JsonView {
@@ -96893,47 +96894,7 @@ public:
   [[nodiscard]] JsonView legacy() const { return at("legacy"); }
 };
 
-class AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2020 : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER : public JsonView {
 public:
   using JsonView::JsonView;
 
@@ -96953,37 +96914,17 @@ public:
   [[nodiscard]] JsonView legacy() const { return at("legacy"); }
 };
 
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021 : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020 : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2024 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025 : public JsonView {
 public:
   using JsonView::JsonView;
 
@@ -97014,26 +96955,6 @@ public:
 };
 
 class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2023 : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018 : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView points() const { return at("points"); }
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019 : public JsonView {
 public:
   using JsonView::JsonView;
 
@@ -97083,7 +97004,7 @@ public:
   [[nodiscard]] JsonView legacy() const { return at("legacy"); }
 };
 
-class AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER : public JsonView {
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025 : public JsonView {
 public:
   using JsonView::JsonView;
 
@@ -97113,6 +97034,106 @@ public:
   [[nodiscard]] JsonView legacy() const { return at("legacy"); }
 };
 
+class AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
+};
+
 class AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2018 : public JsonView {
 public:
   using JsonView::JsonView;
@@ -97129,12 +97150,12 @@ public:
 
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeGREEDINCARNATE GREED_INCARNATE() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeGREEDINCARNATE>("GREED_INCARNATE"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSNOWBALLSNIPER SNOWBALL_SNIPER() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSNOWBALLSNIPER>("SNOWBALL_SNIPER"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025 REAL_SANTA_2025() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025>("REAL_SANTA_2025"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeRUSH RUSH() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeRUSH>("RUSH"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHOLIDAYMIRACLE HOLIDAY_MIRACLE() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHOLIDAYMIRACLE>("HOLIDAY_MIRACLE"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2026 REAL_SANTA_2026() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2026>("REAL_SANTA_2026"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeBOUNCYCASTLE BOUNCY_CASTLE() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeBOUNCYCASTLE>("BOUNCY_CASTLE"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimePRESENTPRIORITIES PRESENT_PRIORITIES() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimePRESENTPRIORITIES>("PRESENT_PRIORITIES"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025 HUNT_BEGINS_2025() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025>("HUNT_BEGINS_2025"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2026 HUNT_BEGINS_2026() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2026>("HUNT_BEGINS_2026"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeLEGENDARY LEGENDARY() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeLEGENDARY>("LEGENDARY"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSNOWPROBLEM SNOW_PROBLEM() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSNOWPROBLEM>("SNOW_PROBLEM"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASQUEST CHRISTMAS_QUEST() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASQUEST>("CHRISTMAS_QUEST"); }
@@ -97179,41 +97200,34 @@ public:
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeICESPREADER ICE_SPREADER() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeICESPREADER>("ICE_SPREADER"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeMELTINGKILLER MELTING_KILLER() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeMELTINGKILLER>("MELTING_KILLER"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSHARINGISCARING SHARING_IS_CARING() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSHARINGISCARING>("SHARING_IS_CARING"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS EAT_THIS() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS>("EAT_THIS"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA REAL_SANTA() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA>("REAL_SANTA"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS GROOPO_RETURNS() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS>("GROOPO_RETURNS"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2020 REAL_SANTA_2020() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2020>("REAL_SANTA_2020"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER CHRISTMAS_TOPPER() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER>("CHRISTMAS_TOPPER"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2021 REAL_SANTA_2021() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2021>("REAL_SANTA_2021"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021 HUNT_BEGINS_2021() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021>("HUNT_BEGINS_2021"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY STEAL_FAIRLY() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY>("STEAL_FAIRLY"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020 HUNT_BEGINS_2020() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020>("HUNT_BEGINS_2020"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2024 REAL_SANTA_2024() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2024>("REAL_SANTA_2024"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025 REAL_SANTA_2025() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2025>("REAL_SANTA_2025"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSECRETESTSANTA SECRETEST_SANTA() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSECRETESTSANTA>("SECRETEST_SANTA"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2022 REAL_SANTA_2022() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2022>("REAL_SANTA_2022"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2023 REAL_SANTA_2023() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2023>("REAL_SANTA_2023"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018 REAL_SANTA_2018() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018>("REAL_SANTA_2018"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019 HUNT_BEGINS_2019() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019>("HUNT_BEGINS_2019"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2019 REAL_SANTA_2019() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2019>("REAL_SANTA_2019"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2023 HUNT_BEGINS_2023() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2023>("HUNT_BEGINS_2023"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2022 HUNT_BEGINS_2022() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2022>("HUNT_BEGINS_2022"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS HUNT_BEGINS() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS>("HUNT_BEGINS"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER SANTA_HELPER() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER>("SANTA_HELPER"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025 HUNT_BEGINS_2025() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2025>("HUNT_BEGINS_2025"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeVERYMERRYBINGO VERY_MERRY_BINGO() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeVERYMERRYBINGO>("VERY_MERRY_BINGO"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2024 HUNT_BEGINS_2024() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2024>("HUNT_BEGINS_2024"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS EAT_THIS() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeEATTHIS>("EAT_THIS"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA REAL_SANTA() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA>("REAL_SANTA"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS GROOPO_RETURNS() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeGROOPORETURNS>("GROOPO_RETURNS"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER CHRISTMAS_TOPPER() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeCHRISTMASTOPPER>("CHRISTMAS_TOPPER"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021 HUNT_BEGINS_2021() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2021>("HUNT_BEGINS_2021"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY STEAL_FAIRLY() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSTEALFAIRLY>("STEAL_FAIRLY"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020 HUNT_BEGINS_2020() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2020>("HUNT_BEGINS_2020"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018 REAL_SANTA_2018() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeREALSANTA2018>("REAL_SANTA_2018"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019 HUNT_BEGINS_2019() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2019>("HUNT_BEGINS_2019"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER SANTA_HELPER() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeSANTAHELPER>("SANTA_HELPER"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2018 HUNT_BEGINS_2018() const { return object_at<AchievementsResponseAchievementsChristmas2017OneTimeHUNTBEGINS2018>("HUNT_BEGINS_2018"); }
 };
 
 class AchievementsResponseAchievementsChristmas2017TieredBESTPRESENTS : public JsonView {
-public:
-  using JsonView::JsonView;
-
-  [[nodiscard]] JsonView name() const { return at("name"); }
-  [[nodiscard]] JsonView description() const { return at("description"); }
-  [[nodiscard]] JsonView tiers() const { return at("tiers"); }
-};
-
-class AchievementsResponseAchievementsChristmas2017TieredADVENT2025 : public JsonView {
 public:
   using JsonView::JsonView;
 
@@ -97255,6 +97269,25 @@ public:
 
   [[nodiscard]] JsonView name() const { return at("name"); }
   [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView tiers() const { return at("tiers"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017TieredADVENT2026 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView tiers() const { return at("tiers"); }
+};
+
+class AchievementsResponseAchievementsChristmas2017TieredADVENT2025 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView legacy() const { return at("legacy"); }
   [[nodiscard]] JsonView tiers() const { return at("tiers"); }
 };
 
@@ -97353,11 +97386,12 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredBESTPRESENTS BEST_PRESENTS() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredBESTPRESENTS>("BEST_PRESENTS"); }
-  [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredADVENT2025 ADVENT_2025() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredADVENT2025>("ADVENT_2025"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredPRESENTCOLLECTOR PRESENT_COLLECTOR() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredPRESENTCOLLECTOR>("PRESENT_COLLECTOR"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredSANTASAYSROUNDS SANTA_SAYS_ROUNDS() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredSANTASAYSROUNDS>("SANTA_SAYS_ROUNDS"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredNOCHRISTMAS NO_CHRISTMAS() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredNOCHRISTMAS>("NO_CHRISTMAS"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredPROTEGE PROTEGE() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredPROTEGE>("PROTEGE"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredADVENT2026 ADVENT_2026() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredADVENT2026>("ADVENT_2026"); }
+  [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredADVENT2025 ADVENT_2025() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredADVENT2025>("ADVENT_2025"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredADVENT2024 ADVENT_2024() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredADVENT2024>("ADVENT_2024"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredADVENT2023 ADVENT_2023() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredADVENT2023>("ADVENT_2023"); }
   [[nodiscard]] AchievementsResponseAchievementsChristmas2017TieredADVENT2022 ADVENT_2022() const { return object_at<AchievementsResponseAchievementsChristmas2017TieredADVENT2022>("ADVENT_2022"); }
