@@ -3440,6 +3440,7 @@ class PlayerResponsePlayerMonthlycrates82026;
 class PlayerResponsePlayerMonthlycrates92026;
 class PlayerResponsePlayerMonthlycrates102026;
 class PlayerResponsePlayerMonthlycrates112026;
+class PlayerResponsePlayerMonthlycrates122026;
 class PlayerResponsePlayerMonthlycrates;
 class PlayerResponsePlayerDmcrates102019;
 class PlayerResponsePlayerAdventRewards2019;
@@ -3574,6 +3575,7 @@ class PlayerResponsePlayerSeasonalChristmas2025Levelling;
 class PlayerResponsePlayerSeasonalChristmas2025Baking;
 class PlayerResponsePlayerSeasonalChristmas2025;
 class PlayerResponsePlayerSeasonalChristmas2026Levelling;
+class PlayerResponsePlayerSeasonalChristmas2026AdventRewards;
 class PlayerResponsePlayerSeasonalChristmas2026;
 class PlayerResponsePlayerSeasonalChristmas;
 class PlayerResponsePlayerSeasonalEaster2022;
@@ -8298,6 +8300,7 @@ public:
   [[nodiscard]] JsonView christmas2017_advent_2025() const { return at("christmas2017_advent_2025"); }
   [[nodiscard]] JsonView arcade_disasters_prepared() const { return at("arcade_disasters_prepared"); }
   [[nodiscard]] JsonView arcade_disasters_survivalist() const { return at("arcade_disasters_survivalist"); }
+  [[nodiscard]] JsonView christmas2017_advent_2026() const { return at("christmas2017_advent_2026"); }
 };
 
 class PlayerResponsePlayerParkourCompletions : public JsonView {
@@ -85244,6 +85247,17 @@ public:
   [[nodiscard]] JsonView NORMAL() const { return at("NORMAL"); }
 };
 
+class PlayerResponsePlayerMonthlycrates122026 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView NORMAL() const { return at("NORMAL"); }
+  [[nodiscard]] JsonView VIP() const { return at("VIP"); }
+  [[nodiscard]] JsonView VIP_PLUS() const { return at("VIP_PLUS"); }
+  [[nodiscard]] JsonView MVP() const { return at("MVP"); }
+  [[nodiscard]] JsonView MVP_PLUS() const { return at("MVP_PLUS"); }
+};
+
 class PlayerResponsePlayerMonthlycrates : public JsonView {
 public:
   using JsonView::JsonView;
@@ -85373,6 +85387,7 @@ public:
   [[nodiscard]] PlayerResponsePlayerMonthlycrates92026 _9_2026() const { return object_at<PlayerResponsePlayerMonthlycrates92026>("9-2026"); }
   [[nodiscard]] PlayerResponsePlayerMonthlycrates102026 _10_2026() const { return object_at<PlayerResponsePlayerMonthlycrates102026>("10-2026"); }
   [[nodiscard]] PlayerResponsePlayerMonthlycrates112026 _11_2026() const { return object_at<PlayerResponsePlayerMonthlycrates112026>("11-2026"); }
+  [[nodiscard]] PlayerResponsePlayerMonthlycrates122026 _12_2026() const { return object_at<PlayerResponsePlayerMonthlycrates122026>("12-2026"); }
 };
 
 class PlayerResponsePlayerDmcrates102019 : public JsonView {
@@ -88110,11 +88125,22 @@ public:
   [[nodiscard]] JsonView experience() const { return at("experience"); }
 };
 
+class PlayerResponsePlayerSeasonalChristmas2026AdventRewards : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView day1() const { return at("day1"); }
+  [[nodiscard]] JsonView day2() const { return at("day2"); }
+  [[nodiscard]] JsonView day4() const { return at("day4"); }
+  [[nodiscard]] JsonView day3() const { return at("day3"); }
+};
+
 class PlayerResponsePlayerSeasonalChristmas2026 : public JsonView {
 public:
   using JsonView::JsonView;
 
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026Levelling levelling() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026Levelling>("levelling"); }
+  [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026AdventRewards adventRewards() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026AdventRewards>("adventRewards"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas : public JsonView {
