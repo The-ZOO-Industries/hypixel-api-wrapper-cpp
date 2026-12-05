@@ -3576,6 +3576,7 @@ class PlayerResponsePlayerSeasonalChristmas2025Baking;
 class PlayerResponsePlayerSeasonalChristmas2025;
 class PlayerResponsePlayerSeasonalChristmas2026Levelling;
 class PlayerResponsePlayerSeasonalChristmas2026AdventRewards;
+class PlayerResponsePlayerSeasonalChristmas2026Presents;
 class PlayerResponsePlayerSeasonalChristmas2026;
 class PlayerResponsePlayerSeasonalChristmas;
 class PlayerResponsePlayerSeasonalEaster2022;
@@ -88135,12 +88136,20 @@ public:
   [[nodiscard]] JsonView day3() const { return at("day3"); }
 };
 
+class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView MAIN_LOBBY_34() const { return at("MAIN_LOBBY_34"); }
+};
+
 class PlayerResponsePlayerSeasonalChristmas2026 : public JsonView {
 public:
   using JsonView::JsonView;
 
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026Levelling levelling() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026Levelling>("levelling"); }
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026AdventRewards adventRewards() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026AdventRewards>("adventRewards"); }
+  [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026Presents presents() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026Presents>("presents"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas : public JsonView {
