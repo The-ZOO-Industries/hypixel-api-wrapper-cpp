@@ -88143,6 +88143,8 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView MAIN_LOBBY_34() const { return at("MAIN_LOBBY_34"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_1() const { return at("MAIN_LOBBY_1"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_28() const { return at("MAIN_LOBBY_28"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026 : public JsonView {
