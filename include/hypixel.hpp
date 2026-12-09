@@ -1942,6 +1942,7 @@ class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025HolidayShopping;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025Megagift;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2025;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026HappyHolidays;
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026TwoWeekPhase;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas;
 class PlayerResponsePlayerStatsBedwarsSeasonal;
@@ -7180,6 +7181,18 @@ class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCollectRunes;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToDusk2;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToHelia;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToMiria;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftSmeltingTalisman;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesClaimLazyMinerPickaxe;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesPlaceSmeltingTalisman;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTravelToDeepCaverns;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftPersonalMiningCompactor;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToElderPaige;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantPickaxe;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantedCult;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCollectLazyMinerCoal;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectives;
 class SkyblockProfileV2ResponseProfileMembersUuidCollection;
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsDeaths;
@@ -62255,11 +62268,19 @@ public:
   [[nodiscard]] JsonView claimed() const { return at("claimed"); }
 };
 
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026TwoWeekPhase : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView progression() const { return at("progression"); }
+};
+
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026 : public JsonView {
 public:
   using JsonView::JsonView;
 
   [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026HappyHolidays happy_holidays() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026HappyHolidays>("happy_holidays"); }
+  [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026TwoWeekPhase two_week_phase() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026TwoWeekPhase>("two_week_phase"); }
 };
 
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas : public JsonView {
@@ -88144,6 +88165,7 @@ public:
   [[nodiscard]] JsonView day6() const { return at("day6"); }
   [[nodiscard]] JsonView day7() const { return at("day7"); }
   [[nodiscard]] JsonView day8() const { return at("day8"); }
+  [[nodiscard]] JsonView day9() const { return at("day9"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
@@ -88155,6 +88177,96 @@ public:
   [[nodiscard]] JsonView MAIN_LOBBY_28() const { return at("MAIN_LOBBY_28"); }
   [[nodiscard]] JsonView PROTOTYPE_1() const { return at("PROTOTYPE_1"); }
   [[nodiscard]] JsonView MAIN_LOBBY_38() const { return at("MAIN_LOBBY_38"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_39() const { return at("MAIN_LOBBY_39"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_15() const { return at("MAIN_LOBBY_15"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_36() const { return at("MAIN_LOBBY_36"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_37() const { return at("MAIN_LOBBY_37"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_20() const { return at("MAIN_LOBBY_20"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_21() const { return at("MAIN_LOBBY_21"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_22() const { return at("MAIN_LOBBY_22"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_23() const { return at("MAIN_LOBBY_23"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_24() const { return at("MAIN_LOBBY_24"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_25() const { return at("MAIN_LOBBY_25"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_40() const { return at("MAIN_LOBBY_40"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_17() const { return at("MAIN_LOBBY_17"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_16() const { return at("MAIN_LOBBY_16"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_35() const { return at("MAIN_LOBBY_35"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_9() const { return at("MAIN_LOBBY_9"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_8() const { return at("MAIN_LOBBY_8"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_7() const { return at("MAIN_LOBBY_7"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_6() const { return at("MAIN_LOBBY_6"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_5() const { return at("MAIN_LOBBY_5"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_3() const { return at("MAIN_LOBBY_3"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_2() const { return at("MAIN_LOBBY_2"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_13() const { return at("MAIN_LOBBY_13"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_11() const { return at("MAIN_LOBBY_11"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_14() const { return at("MAIN_LOBBY_14"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_27() const { return at("MAIN_LOBBY_27"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_30() const { return at("MAIN_LOBBY_30"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_31() const { return at("MAIN_LOBBY_31"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_12() const { return at("MAIN_LOBBY_12"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_26() const { return at("MAIN_LOBBY_26"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_33() const { return at("MAIN_LOBBY_33"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_29() const { return at("MAIN_LOBBY_29"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_4() const { return at("MAIN_LOBBY_4"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_19() const { return at("MAIN_LOBBY_19"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_32() const { return at("MAIN_LOBBY_32"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_10() const { return at("MAIN_LOBBY_10"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_18() const { return at("MAIN_LOBBY_18"); }
+  [[nodiscard]] JsonView BEDWARS_1() const { return at("BEDWARS_1"); }
+  [[nodiscard]] JsonView BEDWARS_2() const { return at("BEDWARS_2"); }
+  [[nodiscard]] JsonView BEDWARS_4() const { return at("BEDWARS_4"); }
+  [[nodiscard]] JsonView BEDWARS_3() const { return at("BEDWARS_3"); }
+  [[nodiscard]] JsonView BEDWARS_5() const { return at("BEDWARS_5"); }
+  [[nodiscard]] JsonView SKYWARS_5() const { return at("SKYWARS_5"); }
+  [[nodiscard]] JsonView SKYWARS_1() const { return at("SKYWARS_1"); }
+  [[nodiscard]] JsonView SKYWARS_2() const { return at("SKYWARS_2"); }
+  [[nodiscard]] JsonView SKYWARS_3() const { return at("SKYWARS_3"); }
+  [[nodiscard]] JsonView SKYWARS_4() const { return at("SKYWARS_4"); }
+  [[nodiscard]] JsonView BLITZ_1() const { return at("BLITZ_1"); }
+  [[nodiscard]] JsonView BLITZ_2() const { return at("BLITZ_2"); }
+  [[nodiscard]] JsonView BLITZ_3() const { return at("BLITZ_3"); }
+  [[nodiscard]] JsonView TNT_1() const { return at("TNT_1"); }
+  [[nodiscard]] JsonView TNT_2() const { return at("TNT_2"); }
+  [[nodiscard]] JsonView TNT_3() const { return at("TNT_3"); }
+  [[nodiscard]] JsonView MEGAWALLS_1() const { return at("MEGAWALLS_1"); }
+  [[nodiscard]] JsonView MEGAWALLS_2() const { return at("MEGAWALLS_2"); }
+  [[nodiscard]] JsonView MEGAWALLS_3() const { return at("MEGAWALLS_3"); }
+  [[nodiscard]] JsonView ARCADE_1() const { return at("ARCADE_1"); }
+  [[nodiscard]] JsonView ARCADE_3() const { return at("ARCADE_3"); }
+  [[nodiscard]] JsonView ARCADE_2() const { return at("ARCADE_2"); }
+  [[nodiscard]] JsonView COPS_AND_CRIMS_2() const { return at("COPS_AND_CRIMS_2"); }
+  [[nodiscard]] JsonView COPS_AND_CRIMS_1() const { return at("COPS_AND_CRIMS_1"); }
+  [[nodiscard]] JsonView COPS_AND_CRIMS_3() const { return at("COPS_AND_CRIMS_3"); }
+  [[nodiscard]] JsonView UHC_1() const { return at("UHC_1"); }
+  [[nodiscard]] JsonView UHC_2() const { return at("UHC_2"); }
+  [[nodiscard]] JsonView UHC_3() const { return at("UHC_3"); }
+  [[nodiscard]] JsonView WARLORDS_1() const { return at("WARLORDS_1"); }
+  [[nodiscard]] JsonView WARLORDS_3() const { return at("WARLORDS_3"); }
+  [[nodiscard]] JsonView WARLORDS_2() const { return at("WARLORDS_2"); }
+  [[nodiscard]] JsonView SMASH_1() const { return at("SMASH_1"); }
+  [[nodiscard]] JsonView SMASH_3() const { return at("SMASH_3"); }
+  [[nodiscard]] JsonView SMASH_2() const { return at("SMASH_2"); }
+  [[nodiscard]] JsonView HOUSING_1() const { return at("HOUSING_1"); }
+  [[nodiscard]] JsonView HOUSING_3() const { return at("HOUSING_3"); }
+  [[nodiscard]] JsonView HOUSING_2() const { return at("HOUSING_2"); }
+  [[nodiscard]] JsonView CLASSIC_1() const { return at("CLASSIC_1"); }
+  [[nodiscard]] JsonView CLASSIC_3() const { return at("CLASSIC_3"); }
+  [[nodiscard]] JsonView CLASSIC_2() const { return at("CLASSIC_2"); }
+  [[nodiscard]] JsonView MURDER_1() const { return at("MURDER_1"); }
+  [[nodiscard]] JsonView MURDER_2() const { return at("MURDER_2"); }
+  [[nodiscard]] JsonView MURDER_3() const { return at("MURDER_3"); }
+  [[nodiscard]] JsonView BUILDBATTLE_1() const { return at("BUILDBATTLE_1"); }
+  [[nodiscard]] JsonView BUILDBATTLE_3() const { return at("BUILDBATTLE_3"); }
+  [[nodiscard]] JsonView BUILDBATTLE_2() const { return at("BUILDBATTLE_2"); }
+  [[nodiscard]] JsonView DUELS_1() const { return at("DUELS_1"); }
+  [[nodiscard]] JsonView DUELS_2() const { return at("DUELS_2"); }
+  [[nodiscard]] JsonView DUELS_3() const { return at("DUELS_3"); }
+  [[nodiscard]] JsonView WOOL_1() const { return at("WOOL_1"); }
+  [[nodiscard]] JsonView WOOL_2() const { return at("WOOL_2"); }
+  [[nodiscard]] JsonView WOOL_3() const { return at("WOOL_3"); }
+  [[nodiscard]] JsonView PROTOTYPE_3() const { return at("PROTOTYPE_3"); }
+  [[nodiscard]] JsonView PROTOTYPE_2() const { return at("PROTOTYPE_2"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026 : public JsonView {
@@ -119376,6 +119488,7 @@ public:
   [[nodiscard]] JsonView highest_magical_power() const { return at("highest_magical_power"); }
   [[nodiscard]] JsonView sort() const { return at("sort"); }
   [[nodiscard]] JsonView pending_slot_refund_notification() const { return at("pending_slot_refund_notification"); }
+  [[nodiscard]] JsonView liquid_tuning_consumed() const { return at("liquid_tuning_consumed"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidLevelingCompletions : public JsonView {
@@ -123338,6 +123451,9 @@ public:
   [[nodiscard]] JsonView shellwise_14() const { return at("shellwise_14"); }
   [[nodiscard]] JsonView shellwise_12() const { return at("shellwise_12"); }
   [[nodiscard]] JsonView baby_bayou_sludge_25() const { return at("baby_bayou_sludge_25"); }
+  [[nodiscard]] JsonView restless_spirit_120() const { return at("restless_spirit_120"); }
+  [[nodiscard]] JsonView poochtergeist_120() const { return at("poochtergeist_120"); }
+  [[nodiscard]] JsonView wild_spirit_40() const { return at("wild_spirit_40"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryDeaths : public JsonView {
@@ -124435,6 +124551,7 @@ public:
   [[nodiscard]] JsonView atoned_revenant_5() const { return at("atoned_revenant_5"); }
   [[nodiscard]] JsonView atoned_champion_5() const { return at("atoned_champion_5"); }
   [[nodiscard]] JsonView mutant_tarantula_4() const { return at("mutant_tarantula_4"); }
+  [[nodiscard]] JsonView sven_packmaster_5() const { return at("sven_packmaster_5"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryMilestone : public JsonView {
@@ -132381,6 +132498,114 @@ public:
   [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
 };
 
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftSmeltingTalisman : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesClaimLazyMinerPickaxe : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesPlaceSmeltingTalisman : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTravelToDeepCaverns : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftPersonalMiningCompactor : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToElderPaige : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantPickaxe : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantedCult : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCollectLazyMinerCoal : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
 class SkyblockProfileV2ResponseProfileMembersUuidObjectives : public JsonView {
 public:
   using JsonView::JsonView;
@@ -133162,6 +133387,18 @@ public:
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToDusk2 talk_to_dusk_2() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToDusk2>("talk_to_dusk_2"); }
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToHelia talk_to_helia() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToHelia>("talk_to_helia"); }
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToMiria talk_to_miria() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToMiria>("talk_to_miria"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftSmeltingTalisman craft_smelting_talisman() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftSmeltingTalisman>("craft_smelting_talisman"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesClaimLazyMinerPickaxe claim_lazy_miner_pickaxe() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesClaimLazyMinerPickaxe>("claim_lazy_miner_pickaxe"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesPlaceSmeltingTalisman place_smelting_talisman() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesPlaceSmeltingTalisman>("place_smelting_talisman"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTravelToDeepCaverns travel_to_deep_caverns() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTravelToDeepCaverns>("travel_to_deep_caverns"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftPersonalMiningCompactor craft_personal_mining_compactor() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesCraftPersonalMiningCompactor>("craft_personal_mining_compactor"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToElderPaige talk_to_elder_paige() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToElderPaige>("talk_to_elder_paige"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantPickaxe elder_paige_enchant_pickaxe() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantPickaxe>("elder_paige_enchant_pickaxe"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantedCult elder_paige_enchanted_cult() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesElderPaigeEnchantedCult>("elder_paige_enchanted_cult"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesCollectLazyMinerCoal collect_lazy_miner_coal() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesCollectLazyMinerCoal>("collect_lazy_miner_coal"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal give_lazy_miner_coal() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal>("give_lazy_miner_coal"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1 reach_coal_collection_1() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1>("reach_coal_collection_1"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna talk_to_smelter_sienna() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna>("talk_to_smelter_sienna"); }
 
   [[nodiscard]] JsonView tutorial() const { return at("tutorial"); }
 };
@@ -133409,6 +133646,7 @@ public:
   [[nodiscard]] JsonView TIGHTLY_TIED_HAY_BALE() const { return at("TIGHTLY_TIED_HAY_BALE"); }
   [[nodiscard]] JsonView HUGE_MUSHROOM_1() const { return at("HUGE_MUSHROOM_1"); }
   [[nodiscard]] JsonView HUGE_MUSHROOM_2() const { return at("HUGE_MUSHROOM_2"); }
+  [[nodiscard]] JsonView COPPER_INGOT() const { return at("COPPER_INGOT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsDeaths : public JsonView {
@@ -135354,6 +135592,13 @@ public:
   [[nodiscard]] JsonView baby_bayou_sludge_25() const { return at("baby_bayou_sludge_25"); }
   [[nodiscard]] JsonView baby_magma_slug_200() const { return at("baby_magma_slug_200"); }
   [[nodiscard]] JsonView reindrake() const { return at("reindrake"); }
+  [[nodiscard]] JsonView restless_spirit() const { return at("restless_spirit"); }
+  [[nodiscard]] JsonView alpha_soul() const { return at("alpha_soul"); }
+  [[nodiscard]] JsonView follower_soul() const { return at("follower_soul"); }
+  [[nodiscard]] JsonView restless_spirit_120() const { return at("restless_spirit_120"); }
+  [[nodiscard]] JsonView poochtergeist() const { return at("poochtergeist"); }
+  [[nodiscard]] JsonView poochtergeist_120() const { return at("poochtergeist_120"); }
+  [[nodiscard]] JsonView wild_spirit() const { return at("wild_spirit"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsMythosBurrowsChainsComplete : public JsonView {
@@ -135960,6 +136205,7 @@ public:
   [[nodiscard]] JsonView head_start() const { return at("head_start"); }
   [[nodiscard]] JsonView eagles_advantage() const { return at("eagles_advantage"); }
   [[nodiscard]] JsonView fairies_refund_processed() const { return at("fairies_refund_processed"); }
+  [[nodiscard]] JsonView axed_refund_processed() const { return at("axed_refund_processed"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerDataExperience : public JsonView {
@@ -137113,6 +137359,18 @@ public:
   [[nodiscard]] JsonView VINYL_CRICKET_CHOIR() const { return at("VINYL_CRICKET_CHOIR"); }
   [[nodiscard]] JsonView VINYL_IMAGINE_DRAGONFLIES() const { return at("VINYL_IMAGINE_DRAGONFLIES"); }
   [[nodiscard]] JsonView VINYL_FIREFLY() const { return at("VINYL_FIREFLY"); }
+  [[nodiscard]] JsonView COPPER_INGOT() const { return at("COPPER_INGOT"); }
+  [[nodiscard]] JsonView ENCHANTED_COPPER_INGOT() const { return at("ENCHANTED_COPPER_INGOT"); }
+  [[nodiscard]] JsonView ENCHANTED_COPPER_BLOCK() const { return at("ENCHANTED_COPPER_BLOCK"); }
+  [[nodiscard]] JsonView LEECH_SUCKER() const { return at("LEECH_SUCKER"); }
+  [[nodiscard]] JsonView WALKER_SCUTE() const { return at("WALKER_SCUTE"); }
+  [[nodiscard]] JsonView SOGGY_SKULL() const { return at("SOGGY_SKULL"); }
+  [[nodiscard]] JsonView GLISTENING_SCALE() const { return at("GLISTENING_SCALE"); }
+  [[nodiscard]] JsonView HYDRA_HEART() const { return at("HYDRA_HEART"); }
+  [[nodiscard]] JsonView ENCHANTED_COOKED_PUFFERFISH() const { return at("ENCHANTED_COOKED_PUFFERFISH"); }
+  [[nodiscard]] JsonView ENCHANTED_COOKED_TROPICAL_FISH() const { return at("ENCHANTED_COOKED_TROPICAL_FISH"); }
+  [[nodiscard]] JsonView ENCHANTED_GLASS() const { return at("ENCHANTED_GLASS"); }
+  [[nodiscard]] JsonView INK_SPLAT() const { return at("INK_SPLAT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidInventoryBackpackContents0 : public JsonView {
@@ -137569,6 +137827,8 @@ public:
   [[nodiscard]] JsonView boss_attempts_tier_0() const { return at("boss_attempts_tier_0"); }
   [[nodiscard]] JsonView boss_attempts_tier_1() const { return at("boss_attempts_tier_1"); }
   [[nodiscard]] JsonView boss_attempts_tier_2() const { return at("boss_attempts_tier_2"); }
+  [[nodiscard]] JsonView boss_attempts_tier_4() const { return at("boss_attempts_tier_4"); }
+  [[nodiscard]] JsonView boss_kills_tier_4() const { return at("boss_kills_tier_4"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidSlayerSlayerBossesZombieClaimedLevels : public JsonView {
@@ -140800,6 +141060,7 @@ public:
   [[nodiscard]] JsonView flora() const { return at("flora"); }
   [[nodiscard]] JsonView catacombs_cap() const { return at("catacombs_cap"); }
   [[nodiscard]] JsonView fiesta_fortune() const { return at("fiesta_fortune"); }
+  [[nodiscard]] JsonView fragment_extract() const { return at("fragment_extract"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidAttributes : public JsonView {
