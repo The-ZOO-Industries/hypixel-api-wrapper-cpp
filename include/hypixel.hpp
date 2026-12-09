@@ -5031,6 +5031,7 @@ class AchievementsResponseAchievementsSkyblockOneTimeROYALRESIDENTDIALOGUE;
 class AchievementsResponseAchievementsSkyblockOneTimeTHEPRODIGY;
 class AchievementsResponseAchievementsSkyblockOneTimeKNOWLEDGEISPOWER;
 class AchievementsResponseAchievementsSkyblockOneTimeCARETAKER;
+class AchievementsResponseAchievementsSkyblockOneTimeDEATHDIDTHEMPART;
 class AchievementsResponseAchievementsSkyblockOneTimeKINGOFTHEPETS;
 class AchievementsResponseAchievementsSkyblockOneTimePERFECTHEIST;
 class AchievementsResponseAchievementsSkyblockOneTimeGOTCHA;
@@ -5164,12 +5165,14 @@ class AchievementsResponseAchievementsSkyblockOneTimeSPEEDOFLIGHT;
 class AchievementsResponseAchievementsSkyblockOneTimeSWAYINGTHEVOTE;
 class AchievementsResponseAchievementsSkyblockOneTimeHIGHERENCHANTS;
 class AchievementsResponseAchievementsSkyblockOneTimeTHREEBIRDSONEARROW;
+class AchievementsResponseAchievementsSkyblockOneTimeDROWNINGININTELLIGENCE;
 class AchievementsResponseAchievementsSkyblockOneTimeHUMBLEBEGINNINGS;
 class AchievementsResponseAchievementsSkyblockOneTimeIKNEWIT;
 class AchievementsResponseAchievementsSkyblockOneTimeDOYOUEVENVOODOO;
 class AchievementsResponseAchievementsSkyblockOneTimePUTSPELL;
 class AchievementsResponseAchievementsSkyblockOneTimeQUESTCOMPLETE;
 class AchievementsResponseAchievementsSkyblockOneTimeBUZZKILL;
+class AchievementsResponseAchievementsSkyblockOneTimeWHEEEEEEEE;
 class AchievementsResponseAchievementsSkyblockOneTimeFRIARLAWRENCE;
 class AchievementsResponseAchievementsSkyblockOneTimeSWEETTOOTH;
 class AchievementsResponseAchievementsSkyblockOneTimeWASTEDPOTENTIAL;
@@ -5196,6 +5199,7 @@ class AchievementsResponseAchievementsSkyblockOneTimeENDCREDITS;
 class AchievementsResponseAchievementsSkyblockOneTimeDULLAHAN;
 class AchievementsResponseAchievementsSkyblockOneTimeMASSPRODUCTION;
 class AchievementsResponseAchievementsSkyblockOneTimeHAPPYNEWYEAR;
+class AchievementsResponseAchievementsSkyblockOneTimeSPIRITBUSTER;
 class AchievementsResponseAchievementsSkyblockOneTimeDRAGONSEGG;
 class AchievementsResponseAchievementsSkyblockOneTimeSOULHUNTER;
 class AchievementsResponseAchievementsSkyblockOneTimeEYEFORANI;
@@ -7859,6 +7863,7 @@ class SkyblockGardenResponseGardenActiveCommissionsPesthunterPamela;
 class SkyblockGardenResponseGardenActiveCommissionsGhostOfGameAgent;
 class SkyblockGardenResponseGardenActiveCommissionsGhostOfArmorsmith;
 class SkyblockGardenResponseGardenActiveCommissionsGhostOfWarren;
+class SkyblockGardenResponseGardenActiveCommissionsOdger;
 class SkyblockGardenResponseGardenActiveCommissions;
 class SkyblockGardenResponseGardenResourcesCollected;
 class SkyblockGardenResponseGardenComposterDataUpgrades;
@@ -7896,6 +7901,7 @@ class SkyblockCollectionsResponseCollectionsMININGItemsUMBER;
 class SkyblockCollectionsResponseCollectionsMININGItemsCOAL;
 class SkyblockCollectionsResponseCollectionsMININGItemsMYCEL;
 class SkyblockCollectionsResponseCollectionsMININGItemsENDERSTONE;
+class SkyblockCollectionsResponseCollectionsMININGItemsCOPPERINGOT;
 class SkyblockCollectionsResponseCollectionsMININGItemsQUARTZ;
 class SkyblockCollectionsResponseCollectionsMININGItemsSAND;
 class SkyblockCollectionsResponseCollectionsMININGItemsIRONINGOT;
@@ -88137,6 +88143,7 @@ public:
   [[nodiscard]] JsonView day5() const { return at("day5"); }
   [[nodiscard]] JsonView day6() const { return at("day6"); }
   [[nodiscard]] JsonView day7() const { return at("day7"); }
+  [[nodiscard]] JsonView day8() const { return at("day8"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
@@ -88146,6 +88153,8 @@ public:
   [[nodiscard]] JsonView MAIN_LOBBY_34() const { return at("MAIN_LOBBY_34"); }
   [[nodiscard]] JsonView MAIN_LOBBY_1() const { return at("MAIN_LOBBY_1"); }
   [[nodiscard]] JsonView MAIN_LOBBY_28() const { return at("MAIN_LOBBY_28"); }
+  [[nodiscard]] JsonView PROTOTYPE_1() const { return at("PROTOTYPE_1"); }
+  [[nodiscard]] JsonView MAIN_LOBBY_38() const { return at("MAIN_LOBBY_38"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026 : public JsonView {
@@ -105878,6 +105887,15 @@ public:
   [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
+class AchievementsResponseAchievementsSkyblockOneTimeDEATHDIDTHEMPART : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+};
+
 class AchievementsResponseAchievementsSkyblockOneTimeKINGOFTHEPETS : public JsonView {
 public:
   using JsonView::JsonView;
@@ -107368,6 +107386,16 @@ public:
   [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
+class AchievementsResponseAchievementsSkyblockOneTimeDROWNINGININTELLIGENCE : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView secret() const { return at("secret"); }
+};
+
 class AchievementsResponseAchievementsSkyblockOneTimeHUMBLEBEGINNINGS : public JsonView {
 public:
   using JsonView::JsonView;
@@ -107433,6 +107461,16 @@ public:
   [[nodiscard]] JsonView description() const { return at("description"); }
   [[nodiscard]] JsonView gamePercentUnlocked() const { return at("gamePercentUnlocked"); }
   [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
+};
+
+class AchievementsResponseAchievementsSkyblockOneTimeWHEEEEEEEE : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView secret() const { return at("secret"); }
 };
 
 class AchievementsResponseAchievementsSkyblockOneTimeFRIARLAWRENCE : public JsonView {
@@ -107724,6 +107762,15 @@ public:
   [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
+class AchievementsResponseAchievementsSkyblockOneTimeSPIRITBUSTER : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView points() const { return at("points"); }
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView description() const { return at("description"); }
+};
+
 class AchievementsResponseAchievementsSkyblockOneTimeDRAGONSEGG : public JsonView {
 public:
   using JsonView::JsonView;
@@ -107871,6 +107918,7 @@ public:
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeTHEPRODIGY THE_PRODIGY() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeTHEPRODIGY>("THE_PRODIGY"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeKNOWLEDGEISPOWER KNOWLEDGE_IS_POWER() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeKNOWLEDGEISPOWER>("KNOWLEDGE_IS_POWER"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeCARETAKER CARETAKER() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeCARETAKER>("CARETAKER"); }
+  [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeDEATHDIDTHEMPART DEATH_DID_THEM_PART() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeDEATHDIDTHEMPART>("DEATH_DID_THEM_PART"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeKINGOFTHEPETS KING_OF_THE_PETS() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeKINGOFTHEPETS>("KING_OF_THE_PETS"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimePERFECTHEIST PERFECT_HEIST() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimePERFECTHEIST>("PERFECT_HEIST"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeGOTCHA GOTCHA() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeGOTCHA>("GOTCHA"); }
@@ -108005,12 +108053,14 @@ public:
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeSWAYINGTHEVOTE SWAYING_THE_VOTE() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeSWAYINGTHEVOTE>("SWAYING_THE_VOTE"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeHIGHERENCHANTS HIGHER_ENCHANTS() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeHIGHERENCHANTS>("HIGHER_ENCHANTS"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeTHREEBIRDSONEARROW THREE_BIRDS_ONE_ARROW() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeTHREEBIRDSONEARROW>("THREE_BIRDS_ONE_ARROW"); }
+  [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeDROWNINGININTELLIGENCE DROWNING_IN_INTELLIGENCE() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeDROWNINGININTELLIGENCE>("DROWNING_IN_INTELLIGENCE"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeHUMBLEBEGINNINGS HUMBLE_BEGINNINGS() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeHUMBLEBEGINNINGS>("HUMBLE_BEGINNINGS"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeIKNEWIT I_KNEW_IT() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeIKNEWIT>("I_KNEW_IT"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeDOYOUEVENVOODOO DO_YOU_EVEN_VOODOO() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeDOYOUEVENVOODOO>("DO_YOU_EVEN_VOODOO"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimePUTSPELL PUT_SPELL() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimePUTSPELL>("PUT_SPELL"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeQUESTCOMPLETE QUEST_COMPLETE() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeQUESTCOMPLETE>("QUEST_COMPLETE"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeBUZZKILL BUZZKILL() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeBUZZKILL>("BUZZKILL"); }
+  [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeWHEEEEEEEE WHEEEEEEEE() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeWHEEEEEEEE>("WHEEEEEEEE"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeFRIARLAWRENCE FRIAR_LAWRENCE() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeFRIARLAWRENCE>("FRIAR_LAWRENCE"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeSWEETTOOTH SWEET_TOOTH() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeSWEETTOOTH>("SWEET_TOOTH"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeWASTEDPOTENTIAL WASTED_POTENTIAL() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeWASTEDPOTENTIAL>("WASTED_POTENTIAL"); }
@@ -108037,6 +108087,7 @@ public:
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeDULLAHAN DULLAHAN() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeDULLAHAN>("DULLAHAN"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeMASSPRODUCTION MASS_PRODUCTION() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeMASSPRODUCTION>("MASS_PRODUCTION"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeHAPPYNEWYEAR HAPPY_NEW_YEAR() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeHAPPYNEWYEAR>("HAPPY_NEW_YEAR"); }
+  [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeSPIRITBUSTER SPIRITBUSTER() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeSPIRITBUSTER>("SPIRITBUSTER"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeDRAGONSEGG DRAGONS_EGG() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeDRAGONSEGG>("DRAGONS_EGG"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeSOULHUNTER SOUL_HUNTER() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeSOULHUNTER>("SOUL_HUNTER"); }
   [[nodiscard]] AchievementsResponseAchievementsSkyblockOneTimeEYEFORANI EYE_FOR_AN_I() const { return object_at<AchievementsResponseAchievementsSkyblockOneTimeEYEFORANI>("EYE_FOR_AN_I"); }
@@ -143512,6 +143563,7 @@ public:
   [[nodiscard]] JsonView ghost_of_armorsmith() const { return at("ghost_of_armorsmith"); }
   [[nodiscard]] JsonView ghost_of_warren() const { return at("ghost_of_warren"); }
   [[nodiscard]] JsonView ghost_of_baking_specialist() const { return at("ghost_of_baking_specialist"); }
+  [[nodiscard]] JsonView odger() const { return at("odger"); }
 };
 
 class SkyblockGardenResponseGardenCommissionDataCompleted : public JsonView {
@@ -143666,6 +143718,7 @@ public:
   [[nodiscard]] JsonView ghost_of_armorsmith() const { return at("ghost_of_armorsmith"); }
   [[nodiscard]] JsonView ghost_of_warren() const { return at("ghost_of_warren"); }
   [[nodiscard]] JsonView ghost_of_baking_specialist() const { return at("ghost_of_baking_specialist"); }
+  [[nodiscard]] JsonView odger() const { return at("odger"); }
 };
 
 class SkyblockGardenResponseGardenCommissionData : public JsonView {
@@ -145158,6 +145211,15 @@ public:
   [[nodiscard]] JsonView position() const { return at("position"); }
 };
 
+class SkyblockGardenResponseGardenActiveCommissionsOdger : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView requirement() const { return at("requirement"); }
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView position() const { return at("position"); }
+};
+
 class SkyblockGardenResponseGardenActiveCommissions : public JsonView {
 public:
   using JsonView::JsonView;
@@ -145309,6 +145371,7 @@ public:
   [[nodiscard]] SkyblockGardenResponseGardenActiveCommissionsGhostOfGameAgent ghost_of_game_agent() const { return object_at<SkyblockGardenResponseGardenActiveCommissionsGhostOfGameAgent>("ghost_of_game_agent"); }
   [[nodiscard]] SkyblockGardenResponseGardenActiveCommissionsGhostOfArmorsmith ghost_of_armorsmith() const { return object_at<SkyblockGardenResponseGardenActiveCommissionsGhostOfArmorsmith>("ghost_of_armorsmith"); }
   [[nodiscard]] SkyblockGardenResponseGardenActiveCommissionsGhostOfWarren ghost_of_warren() const { return object_at<SkyblockGardenResponseGardenActiveCommissionsGhostOfWarren>("ghost_of_warren"); }
+  [[nodiscard]] SkyblockGardenResponseGardenActiveCommissionsOdger odger() const { return object_at<SkyblockGardenResponseGardenActiveCommissionsOdger>("odger"); }
 };
 
 class SkyblockGardenResponseGardenResourcesCollected : public JsonView {
@@ -145690,6 +145753,15 @@ public:
   [[nodiscard]] JsonView tiers() const { return at("tiers"); }
 };
 
+class SkyblockCollectionsResponseCollectionsMININGItemsCOPPERINGOT : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView maxTiers() const { return at("maxTiers"); }
+  [[nodiscard]] JsonView tiers() const { return at("tiers"); }
+};
+
 class SkyblockCollectionsResponseCollectionsMININGItemsQUARTZ : public JsonView {
 public:
   using JsonView::JsonView;
@@ -145871,6 +145943,7 @@ public:
   [[nodiscard]] SkyblockCollectionsResponseCollectionsMININGItemsCOAL COAL() const { return object_at<SkyblockCollectionsResponseCollectionsMININGItemsCOAL>("COAL"); }
   [[nodiscard]] SkyblockCollectionsResponseCollectionsMININGItemsMYCEL MYCEL() const { return object_at<SkyblockCollectionsResponseCollectionsMININGItemsMYCEL>("MYCEL"); }
   [[nodiscard]] SkyblockCollectionsResponseCollectionsMININGItemsENDERSTONE ENDER_STONE() const { return object_at<SkyblockCollectionsResponseCollectionsMININGItemsENDERSTONE>("ENDER_STONE"); }
+  [[nodiscard]] SkyblockCollectionsResponseCollectionsMININGItemsCOPPERINGOT COPPER_INGOT() const { return object_at<SkyblockCollectionsResponseCollectionsMININGItemsCOPPERINGOT>("COPPER_INGOT"); }
   [[nodiscard]] SkyblockCollectionsResponseCollectionsMININGItemsQUARTZ QUARTZ() const { return object_at<SkyblockCollectionsResponseCollectionsMININGItemsQUARTZ>("QUARTZ"); }
   [[nodiscard]] SkyblockCollectionsResponseCollectionsMININGItemsSAND SAND() const { return object_at<SkyblockCollectionsResponseCollectionsMININGItemsSAND>("SAND"); }
   [[nodiscard]] SkyblockCollectionsResponseCollectionsMININGItemsIRONINGOT IRON_INGOT() const { return object_at<SkyblockCollectionsResponseCollectionsMININGItemsIRONINGOT>("IRON_INGOT"); }
