@@ -2533,6 +2533,9 @@ class PlayerResponsePlayerStatsMainLobbyFishingStats2026Summer;
 class PlayerResponsePlayerStatsMainLobbyFishingStats2026HalloweenWater;
 class PlayerResponsePlayerStatsMainLobbyFishingStats2026HalloweenLava;
 class PlayerResponsePlayerStatsMainLobbyFishingStats2026Halloween;
+class PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasWater;
+class PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasIce;
+class PlayerResponsePlayerStatsMainLobbyFishingStats2026Christmas;
 class PlayerResponsePlayerStatsMainLobbyFishingStats2026;
 class PlayerResponsePlayerStatsMainLobbyFishingStatsPermanentWater;
 class PlayerResponsePlayerStatsMainLobbyFishingStatsPermanentIndividualFish;
@@ -3578,6 +3581,7 @@ class PlayerResponsePlayerSeasonalChristmas2025;
 class PlayerResponsePlayerSeasonalChristmas2026Levelling;
 class PlayerResponsePlayerSeasonalChristmas2026AdventRewards;
 class PlayerResponsePlayerSeasonalChristmas2026Presents;
+class PlayerResponsePlayerSeasonalChristmas2026Baking;
 class PlayerResponsePlayerSeasonalChristmas2026;
 class PlayerResponsePlayerSeasonalChristmas;
 class PlayerResponsePlayerSeasonalEaster2022;
@@ -7193,6 +7197,7 @@ class SkyblockProfileV2ResponseProfileMembersUuidObjectivesCollectLazyMinerCoal;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesShowGertrudeGoldGolemPetBlueprint;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectives;
 class SkyblockProfileV2ResponseProfileMembersUuidCollection;
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsDeaths;
@@ -72102,6 +72107,7 @@ public:
   [[nodiscard]] JsonView cozy() const { return at("cozy"); }
   [[nodiscard]] JsonView monastery() const { return at("monastery"); }
   [[nodiscard]] JsonView dirigible() const { return at("dirigible"); }
+  [[nodiscard]] JsonView cemetery() const { return at("cemetery"); }
 };
 
 class PlayerResponsePlayerStatsBuildBattleFavorites : public JsonView {
@@ -74969,6 +74975,34 @@ public:
   [[nodiscard]] PlayerResponsePlayerStatsMainLobbyFishingStats2026HalloweenLava lava() const { return object_at<PlayerResponsePlayerStatsMainLobbyFishingStats2026HalloweenLava>("lava"); }
 };
 
+class PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasWater : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView fish() const { return at("fish"); }
+  [[nodiscard]] JsonView junk() const { return at("junk"); }
+  [[nodiscard]] JsonView treasure() const { return at("treasure"); }
+  [[nodiscard]] JsonView orb() const { return at("orb"); }
+};
+
+class PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasIce : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView orb() const { return at("orb"); }
+  [[nodiscard]] JsonView junk() const { return at("junk"); }
+  [[nodiscard]] JsonView fish() const { return at("fish"); }
+  [[nodiscard]] JsonView treasure() const { return at("treasure"); }
+};
+
+class PlayerResponsePlayerStatsMainLobbyFishingStats2026Christmas : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasWater water() const { return object_at<PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasWater>("water"); }
+  [[nodiscard]] PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasIce ice() const { return object_at<PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasIce>("ice"); }
+};
+
 class PlayerResponsePlayerStatsMainLobbyFishingStats2026 : public JsonView {
 public:
   using JsonView::JsonView;
@@ -74976,6 +75010,7 @@ public:
   [[nodiscard]] PlayerResponsePlayerStatsMainLobbyFishingStats2026Easter easter() const { return object_at<PlayerResponsePlayerStatsMainLobbyFishingStats2026Easter>("easter"); }
   [[nodiscard]] PlayerResponsePlayerStatsMainLobbyFishingStats2026Summer summer() const { return object_at<PlayerResponsePlayerStatsMainLobbyFishingStats2026Summer>("summer"); }
   [[nodiscard]] PlayerResponsePlayerStatsMainLobbyFishingStats2026Halloween halloween() const { return object_at<PlayerResponsePlayerStatsMainLobbyFishingStats2026Halloween>("halloween"); }
+  [[nodiscard]] PlayerResponsePlayerStatsMainLobbyFishingStats2026Christmas christmas() const { return object_at<PlayerResponsePlayerStatsMainLobbyFishingStats2026Christmas>("christmas"); }
 };
 
 class PlayerResponsePlayerStatsMainLobbyFishingStatsPermanentWater : public JsonView {
@@ -88269,6 +88304,13 @@ public:
   [[nodiscard]] JsonView PROTOTYPE_2() const { return at("PROTOTYPE_2"); }
 };
 
+class PlayerResponsePlayerSeasonalChristmas2026Baking : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView best_score() const { return at("best_score"); }
+};
+
 class PlayerResponsePlayerSeasonalChristmas2026 : public JsonView {
 public:
   using JsonView::JsonView;
@@ -88276,6 +88318,7 @@ public:
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026Levelling levelling() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026Levelling>("levelling"); }
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026AdventRewards adventRewards() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026AdventRewards>("adventRewards"); }
   [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026Presents presents() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026Presents>("presents"); }
+  [[nodiscard]] PlayerResponsePlayerSeasonalChristmas2026Baking baking() const { return object_at<PlayerResponsePlayerSeasonalChristmas2026Baking>("baking"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas : public JsonView {
@@ -132606,6 +132649,15 @@ public:
   [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
 };
 
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesShowGertrudeGoldGolemPetBlueprint : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
 class SkyblockProfileV2ResponseProfileMembersUuidObjectives : public JsonView {
 public:
   using JsonView::JsonView;
@@ -133399,6 +133451,7 @@ public:
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal give_lazy_miner_coal() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal>("give_lazy_miner_coal"); }
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1 reach_coal_collection_1() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1>("reach_coal_collection_1"); }
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna talk_to_smelter_sienna() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna>("talk_to_smelter_sienna"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesShowGertrudeGoldGolemPetBlueprint show_gertrude_gold_golem_pet_blueprint() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesShowGertrudeGoldGolemPetBlueprint>("show_gertrude_gold_golem_pet_blueprint"); }
 
   [[nodiscard]] JsonView tutorial() const { return at("tutorial"); }
 };
@@ -135599,6 +135652,9 @@ public:
   [[nodiscard]] JsonView poochtergeist() const { return at("poochtergeist"); }
   [[nodiscard]] JsonView poochtergeist_120() const { return at("poochtergeist_120"); }
   [[nodiscard]] JsonView wild_spirit() const { return at("wild_spirit"); }
+  [[nodiscard]] JsonView generator_squid() const { return at("generator_squid"); }
+  [[nodiscard]] JsonView generator_cod() const { return at("generator_cod"); }
+  [[nodiscard]] JsonView generator_pufferfish() const { return at("generator_pufferfish"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsMythosBurrowsChainsComplete : public JsonView {
@@ -137371,6 +137427,7 @@ public:
   [[nodiscard]] JsonView ENCHANTED_COOKED_TROPICAL_FISH() const { return at("ENCHANTED_COOKED_TROPICAL_FISH"); }
   [[nodiscard]] JsonView ENCHANTED_GLASS() const { return at("ENCHANTED_GLASS"); }
   [[nodiscard]] JsonView INK_SPLAT() const { return at("INK_SPLAT"); }
+  [[nodiscard]] JsonView SVEN_FRAGMENT() const { return at("SVEN_FRAGMENT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidInventoryBackpackContents0 : public JsonView {
