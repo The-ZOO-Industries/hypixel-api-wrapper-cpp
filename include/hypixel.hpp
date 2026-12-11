@@ -7198,6 +7198,7 @@ class SkyblockProfileV2ResponseProfileMembersUuidObjectivesGiveLazyMinerCoal;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectivesShowGertrudeGoldGolemPetBlueprint;
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToRedstoneMinerCompactor;
 class SkyblockProfileV2ResponseProfileMembersUuidObjectives;
 class SkyblockProfileV2ResponseProfileMembersUuidCollection;
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsDeaths;
@@ -88201,6 +88202,7 @@ public:
   [[nodiscard]] JsonView day7() const { return at("day7"); }
   [[nodiscard]] JsonView day8() const { return at("day8"); }
   [[nodiscard]] JsonView day9() const { return at("day9"); }
+  [[nodiscard]] JsonView day10() const { return at("day10"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
@@ -132658,6 +132660,15 @@ public:
   [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
 };
 
+class SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToRedstoneMinerCompactor : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView status() const { return at("status"); }
+  [[nodiscard]] JsonView progress() const { return at("progress"); }
+  [[nodiscard]] JsonView completed_at() const { return at("completed_at"); }
+};
+
 class SkyblockProfileV2ResponseProfileMembersUuidObjectives : public JsonView {
 public:
   using JsonView::JsonView;
@@ -133452,6 +133463,7 @@ public:
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1 reach_coal_collection_1() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesReachCoalCollection1>("reach_coal_collection_1"); }
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna talk_to_smelter_sienna() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToSmelterSienna>("talk_to_smelter_sienna"); }
   [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesShowGertrudeGoldGolemPetBlueprint show_gertrude_gold_golem_pet_blueprint() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesShowGertrudeGoldGolemPetBlueprint>("show_gertrude_gold_golem_pet_blueprint"); }
+  [[nodiscard]] SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToRedstoneMinerCompactor talk_to_redstone_miner_compactor() const { return object_at<SkyblockProfileV2ResponseProfileMembersUuidObjectivesTalkToRedstoneMinerCompactor>("talk_to_redstone_miner_compactor"); }
 
   [[nodiscard]] JsonView tutorial() const { return at("tutorial"); }
 };
@@ -135655,6 +135667,10 @@ public:
   [[nodiscard]] JsonView generator_squid() const { return at("generator_squid"); }
   [[nodiscard]] JsonView generator_cod() const { return at("generator_cod"); }
   [[nodiscard]] JsonView generator_pufferfish() const { return at("generator_pufferfish"); }
+  [[nodiscard]] JsonView generator_tropical_fish() const { return at("generator_tropical_fish"); }
+  [[nodiscard]] JsonView wild_spirit_40() const { return at("wild_spirit_40"); }
+  [[nodiscard]] JsonView copper_golem() const { return at("copper_golem"); }
+  [[nodiscard]] JsonView lonewolf() const { return at("lonewolf"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsMythosBurrowsChainsComplete : public JsonView {
@@ -137428,6 +137444,7 @@ public:
   [[nodiscard]] JsonView ENCHANTED_GLASS() const { return at("ENCHANTED_GLASS"); }
   [[nodiscard]] JsonView INK_SPLAT() const { return at("INK_SPLAT"); }
   [[nodiscard]] JsonView SVEN_FRAGMENT() const { return at("SVEN_FRAGMENT"); }
+  [[nodiscard]] JsonView MYTHIC_BAIT() const { return at("MYTHIC_BAIT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidInventoryBackpackContents0 : public JsonView {
