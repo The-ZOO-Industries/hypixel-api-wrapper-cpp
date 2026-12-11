@@ -88203,6 +88203,7 @@ public:
   [[nodiscard]] JsonView day8() const { return at("day8"); }
   [[nodiscard]] JsonView day9() const { return at("day9"); }
   [[nodiscard]] JsonView day10() const { return at("day10"); }
+  [[nodiscard]] JsonView day11() const { return at("day11"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
@@ -106051,6 +106052,8 @@ public:
   [[nodiscard]] JsonView points() const { return at("points"); }
   [[nodiscard]] JsonView name() const { return at("name"); }
   [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView gamePercentUnlocked() const { return at("gamePercentUnlocked"); }
+  [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
 class AchievementsResponseAchievementsSkyblockOneTimeKINGOFTHEPETS : public JsonView {
@@ -107551,6 +107554,8 @@ public:
   [[nodiscard]] JsonView name() const { return at("name"); }
   [[nodiscard]] JsonView description() const { return at("description"); }
   [[nodiscard]] JsonView secret() const { return at("secret"); }
+  [[nodiscard]] JsonView gamePercentUnlocked() const { return at("gamePercentUnlocked"); }
+  [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
 class AchievementsResponseAchievementsSkyblockOneTimeHUMBLEBEGINNINGS : public JsonView {
@@ -107628,6 +107633,8 @@ public:
   [[nodiscard]] JsonView name() const { return at("name"); }
   [[nodiscard]] JsonView description() const { return at("description"); }
   [[nodiscard]] JsonView secret() const { return at("secret"); }
+  [[nodiscard]] JsonView gamePercentUnlocked() const { return at("gamePercentUnlocked"); }
+  [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
 class AchievementsResponseAchievementsSkyblockOneTimeFRIARLAWRENCE : public JsonView {
@@ -107926,6 +107933,8 @@ public:
   [[nodiscard]] JsonView points() const { return at("points"); }
   [[nodiscard]] JsonView name() const { return at("name"); }
   [[nodiscard]] JsonView description() const { return at("description"); }
+  [[nodiscard]] JsonView gamePercentUnlocked() const { return at("gamePercentUnlocked"); }
+  [[nodiscard]] JsonView globalPercentUnlocked() const { return at("globalPercentUnlocked"); }
 };
 
 class AchievementsResponseAchievementsSkyblockOneTimeDRAGONSEGG : public JsonView {
@@ -135671,6 +135680,7 @@ public:
   [[nodiscard]] JsonView wild_spirit_40() const { return at("wild_spirit_40"); }
   [[nodiscard]] JsonView copper_golem() const { return at("copper_golem"); }
   [[nodiscard]] JsonView lonewolf() const { return at("lonewolf"); }
+  [[nodiscard]] JsonView phanpyre_10() const { return at("phanpyre_10"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsMythosBurrowsChainsComplete : public JsonView {
@@ -137445,6 +137455,8 @@ public:
   [[nodiscard]] JsonView INK_SPLAT() const { return at("INK_SPLAT"); }
   [[nodiscard]] JsonView SVEN_FRAGMENT() const { return at("SVEN_FRAGMENT"); }
   [[nodiscard]] JsonView MYTHIC_BAIT() const { return at("MYTHIC_BAIT"); }
+  [[nodiscard]] JsonView ENCHANTED_INK_PUDDLE() const { return at("ENCHANTED_INK_PUDDLE"); }
+  [[nodiscard]] JsonView INFERNO_FRAGMENT() const { return at("INFERNO_FRAGMENT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidInventoryBackpackContents0 : public JsonView {
