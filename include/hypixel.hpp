@@ -88232,6 +88232,7 @@ public:
   [[nodiscard]] JsonView day10() const { return at("day10"); }
   [[nodiscard]] JsonView day11() const { return at("day11"); }
   [[nodiscard]] JsonView day12() const { return at("day12"); }
+  [[nodiscard]] JsonView day13() const { return at("day13"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
