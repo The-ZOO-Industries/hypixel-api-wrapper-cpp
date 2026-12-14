@@ -137486,6 +137486,9 @@ public:
   [[nodiscard]] JsonView MYTHIC_BAIT() const { return at("MYTHIC_BAIT"); }
   [[nodiscard]] JsonView ENCHANTED_INK_PUDDLE() const { return at("ENCHANTED_INK_PUDDLE"); }
   [[nodiscard]] JsonView INFERNO_FRAGMENT() const { return at("INFERNO_FRAGMENT"); }
+  [[nodiscard]] JsonView COMMON_BAIT() const { return at("COMMON_BAIT"); }
+  [[nodiscard]] JsonView RARE_BAIT() const { return at("RARE_BAIT"); }
+  [[nodiscard]] JsonView UNCOMMON_BAIT() const { return at("UNCOMMON_BAIT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidInventoryBackpackContents0 : public JsonView {
