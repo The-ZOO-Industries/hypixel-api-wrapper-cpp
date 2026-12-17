@@ -88236,6 +88236,7 @@ public:
   [[nodiscard]] JsonView day14() const { return at("day14"); }
   [[nodiscard]] JsonView day15() const { return at("day15"); }
   [[nodiscard]] JsonView day16() const { return at("day16"); }
+  [[nodiscard]] JsonView day17() const { return at("day17"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
@@ -139754,6 +139755,10 @@ public:
   [[nodiscard]] JsonView toggle_deep_waters() const { return at("toggle_deep_waters"); }
   [[nodiscard]] JsonView beekeeper() const { return at("beekeeper"); }
   [[nodiscard]] JsonView toggle_beekeeper() const { return at("toggle_beekeeper"); }
+  [[nodiscard]] JsonView axe_toss() const { return at("axe_toss"); }
+  [[nodiscard]] JsonView galateas_might() const { return at("galateas_might"); }
+  [[nodiscard]] JsonView toggle_axe_toss() const { return at("toggle_axe_toss"); }
+  [[nodiscard]] JsonView toggle_galateas_might() const { return at("toggle_galateas_might"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidSkillTreeNodesForaging4 : public JsonView {
@@ -140293,6 +140298,7 @@ public:
   [[nodiscard]] JsonView mining_3() const { return at("mining_3"); }
   [[nodiscard]] JsonView mining_4() const { return at("mining_4"); }
   [[nodiscard]] JsonView mining_5() const { return at("mining_5"); }
+  [[nodiscard]] JsonView foraging_3() const { return at("foraging_3"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidSkillTreeTokensSpent : public JsonView {
@@ -143566,6 +143572,7 @@ public:
   [[nodiscard]] JsonView tuning_points_slot() const { return at("tuning_points_slot"); }
   [[nodiscard]] JsonView pet() const { return at("pet"); }
   [[nodiscard]] JsonView mining_core_selected_slot() const { return at("mining_core_selected_slot"); }
+  [[nodiscard]] JsonView foraging_core_selected_slot() const { return at("foraging_core_selected_slot"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidLoadoutLoadouts22 : public JsonView {
@@ -143612,6 +143619,12 @@ public:
 
   [[nodiscard]] JsonView id() const { return at("id"); }
   [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView armor_set_id() const { return at("armor_set_id"); }
+  [[nodiscard]] JsonView equipment_set_id() const { return at("equipment_set_id"); }
+  [[nodiscard]] JsonView power_stone() const { return at("power_stone"); }
+  [[nodiscard]] JsonView tuning_points_slot() const { return at("tuning_points_slot"); }
+  [[nodiscard]] JsonView pet() const { return at("pet"); }
+  [[nodiscard]] JsonView favoredBait() const { return at("favoredBait"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidLoadoutLoadouts26 : public JsonView {
@@ -143620,6 +143633,11 @@ public:
 
   [[nodiscard]] JsonView id() const { return at("id"); }
   [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView armor_set_id() const { return at("armor_set_id"); }
+  [[nodiscard]] JsonView equipment_set_id() const { return at("equipment_set_id"); }
+  [[nodiscard]] JsonView power_stone() const { return at("power_stone"); }
+  [[nodiscard]] JsonView tuning_points_slot() const { return at("tuning_points_slot"); }
+  [[nodiscard]] JsonView pet() const { return at("pet"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidLoadoutLoadouts27 : public JsonView {
@@ -143628,6 +143646,11 @@ public:
 
   [[nodiscard]] JsonView id() const { return at("id"); }
   [[nodiscard]] JsonView name() const { return at("name"); }
+  [[nodiscard]] JsonView armor_set_id() const { return at("armor_set_id"); }
+  [[nodiscard]] JsonView equipment_set_id() const { return at("equipment_set_id"); }
+  [[nodiscard]] JsonView power_stone() const { return at("power_stone"); }
+  [[nodiscard]] JsonView tuning_points_slot() const { return at("tuning_points_slot"); }
+  [[nodiscard]] JsonView pet() const { return at("pet"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidLoadoutLoadouts : public JsonView {
