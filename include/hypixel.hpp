@@ -122251,6 +122251,9 @@ public:
   [[nodiscard]] JsonView powder_spent_non_refundable_glacite_3() const { return at("powder_spent_non_refundable_glacite_3"); }
   [[nodiscard]] JsonView powder_spent_non_refundable_glacite_4() const { return at("powder_spent_non_refundable_glacite_4"); }
   [[nodiscard]] JsonView powder_spent_non_refundable_glacite_5() const { return at("powder_spent_non_refundable_glacite_5"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_gemstone_3() const { return at("powder_spent_non_refundable_gemstone_3"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_gemstone_4() const { return at("powder_spent_non_refundable_gemstone_4"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_gemstone_5() const { return at("powder_spent_non_refundable_gemstone_5"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryKills : public JsonView {
@@ -137503,6 +137506,7 @@ public:
   [[nodiscard]] JsonView RARE_BAIT() const { return at("RARE_BAIT"); }
   [[nodiscard]] JsonView UNCOMMON_BAIT() const { return at("UNCOMMON_BAIT"); }
   [[nodiscard]] JsonView TARANTULA_FRAGMENT() const { return at("TARANTULA_FRAGMENT"); }
+  [[nodiscard]] JsonView VOIDGLOOM_FRAGMENT() const { return at("VOIDGLOOM_FRAGMENT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidInventoryBackpackContents0 : public JsonView {
@@ -140783,6 +140787,7 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView spent() const { return at("spent"); }
+  [[nodiscard]] JsonView spent_non_refundable() const { return at("spent_non_refundable"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidForagingCoreWhispersDesert4 : public JsonView {
@@ -140790,6 +140795,7 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView spent() const { return at("spent"); }
+  [[nodiscard]] JsonView spent_non_refundable() const { return at("spent_non_refundable"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidForagingCoreWhispersDesert5 : public JsonView {
@@ -140797,6 +140803,7 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView spent() const { return at("spent"); }
+  [[nodiscard]] JsonView spent_non_refundable() const { return at("spent_non_refundable"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidForagingCoreWhispersDesert : public JsonView {
