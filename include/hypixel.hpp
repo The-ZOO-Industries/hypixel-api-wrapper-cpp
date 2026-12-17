@@ -122248,6 +122248,9 @@ public:
   [[nodiscard]] JsonView powder_spent_titanium_5() const { return at("powder_spent_titanium_5"); }
   [[nodiscard]] JsonView powder_spent_non_refundable_mithril() const { return at("powder_spent_non_refundable_mithril"); }
   [[nodiscard]] JsonView powder_spent_non_refundable_mithril_2() const { return at("powder_spent_non_refundable_mithril_2"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_glacite_3() const { return at("powder_spent_non_refundable_glacite_3"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_glacite_4() const { return at("powder_spent_non_refundable_glacite_4"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_glacite_5() const { return at("powder_spent_non_refundable_glacite_5"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryKills : public JsonView {
@@ -124641,6 +124644,7 @@ public:
   [[nodiscard]] JsonView mutant_tarantula_4() const { return at("mutant_tarantula_4"); }
   [[nodiscard]] JsonView sven_packmaster_5() const { return at("sven_packmaster_5"); }
   [[nodiscard]] JsonView restless_spirit_120() const { return at("restless_spirit_120"); }
+  [[nodiscard]] JsonView poochtergeist_120() const { return at("poochtergeist_120"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryMilestone : public JsonView {
@@ -134307,6 +134311,7 @@ public:
   [[nodiscard]] JsonView atoned_champion() const { return at("atoned_champion"); }
   [[nodiscard]] JsonView mutant_tarantula() const { return at("mutant_tarantula"); }
   [[nodiscard]] JsonView restless_spirit() const { return at("restless_spirit"); }
+  [[nodiscard]] JsonView poochtergeist() const { return at("poochtergeist"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsKills : public JsonView {
@@ -145628,6 +145633,7 @@ public:
   [[nodiscard]] JsonView requirement() const { return at("requirement"); }
   [[nodiscard]] JsonView status() const { return at("status"); }
   [[nodiscard]] JsonView position() const { return at("position"); }
+  [[nodiscard]] JsonView bonus_rewards() const { return at("bonus_rewards"); }
 };
 
 class SkyblockGardenResponseGardenActiveCommissions : public JsonView {
