@@ -137507,6 +137507,7 @@ public:
   [[nodiscard]] JsonView UNCOMMON_BAIT() const { return at("UNCOMMON_BAIT"); }
   [[nodiscard]] JsonView TARANTULA_FRAGMENT() const { return at("TARANTULA_FRAGMENT"); }
   [[nodiscard]] JsonView VOIDGLOOM_FRAGMENT() const { return at("VOIDGLOOM_FRAGMENT"); }
+  [[nodiscard]] JsonView REVENANT_FRAGMENT() const { return at("REVENANT_FRAGMENT"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidInventoryBackpackContents0 : public JsonView {
