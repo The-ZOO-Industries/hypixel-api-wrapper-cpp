@@ -140739,6 +140739,7 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView spent() const { return at("spent"); }
+  [[nodiscard]] JsonView spent_non_refundable() const { return at("spent_non_refundable"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidForagingCoreWhispersForest4 : public JsonView {
@@ -140746,6 +140747,7 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView spent() const { return at("spent"); }
+  [[nodiscard]] JsonView spent_non_refundable() const { return at("spent_non_refundable"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidForagingCoreWhispersForest5 : public JsonView {
@@ -140753,6 +140755,7 @@ public:
   using JsonView::JsonView;
 
   [[nodiscard]] JsonView spent() const { return at("spent"); }
+  [[nodiscard]] JsonView spent_non_refundable() const { return at("spent_non_refundable"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidForagingCoreWhispersForest : public JsonView {
