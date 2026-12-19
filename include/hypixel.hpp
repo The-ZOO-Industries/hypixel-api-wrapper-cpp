@@ -75011,6 +75011,7 @@ public:
   [[nodiscard]] JsonView junk() const { return at("junk"); }
   [[nodiscard]] JsonView treasure() const { return at("treasure"); }
   [[nodiscard]] JsonView orb() const { return at("orb"); }
+  [[nodiscard]] JsonView plant() const { return at("plant"); }
 };
 
 class PlayerResponsePlayerStatsMainLobbyFishingStats2026ChristmasIce : public JsonView {
@@ -88238,6 +88239,7 @@ public:
   [[nodiscard]] JsonView day16() const { return at("day16"); }
   [[nodiscard]] JsonView day17() const { return at("day17"); }
   [[nodiscard]] JsonView day18() const { return at("day18"); }
+  [[nodiscard]] JsonView day19() const { return at("day19"); }
 };
 
 class PlayerResponsePlayerSeasonalChristmas2026Presents : public JsonView {
