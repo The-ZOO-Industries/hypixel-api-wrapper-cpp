@@ -124652,6 +124652,8 @@ public:
   [[nodiscard]] JsonView sven_packmaster_5() const { return at("sven_packmaster_5"); }
   [[nodiscard]] JsonView restless_spirit_120() const { return at("restless_spirit_120"); }
   [[nodiscard]] JsonView poochtergeist_120() const { return at("poochtergeist_120"); }
+  [[nodiscard]] JsonView riftstalker_bloodfiend_1() const { return at("riftstalker_bloodfiend_1"); }
+  [[nodiscard]] JsonView voidgloom_seraph_2() const { return at("voidgloom_seraph_2"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryMilestone : public JsonView {
