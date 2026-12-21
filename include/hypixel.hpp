@@ -82444,6 +82444,7 @@ public:
   [[nodiscard]] JsonView ARCADE__blocking_dead_challenge() const { return at("ARCADE__blocking_dead_challenge"); }
   [[nodiscard]] JsonView WOOL_GAMES__wool_wars_challenge() const { return at("WOOL_GAMES__wool_wars_challenge"); }
   [[nodiscard]] JsonView BEDWARS__defensive() const { return at("BEDWARS__defensive"); }
+  [[nodiscard]] JsonView ARCADE__farm_hunt_challenge() const { return at("ARCADE__farm_hunt_challenge"); }
 };
 
 class PlayerResponsePlayerChallengesDayJ : public JsonView {
