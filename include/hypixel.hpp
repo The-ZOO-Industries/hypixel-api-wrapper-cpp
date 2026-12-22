@@ -1946,6 +1946,7 @@ class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026TwoWeekPhase;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026GiftExchange;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026SeasonOfGiving;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026WinterVacation;
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026FestiveFrenzy;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026;
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas;
 class PlayerResponsePlayerStatsBedwarsSeasonal;
@@ -62305,6 +62306,13 @@ public:
   [[nodiscard]] JsonView progression() const { return at("progression"); }
 };
 
+class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026FestiveFrenzy : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView progression() const { return at("progression"); }
+};
+
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026 : public JsonView {
 public:
   using JsonView::JsonView;
@@ -62314,6 +62322,7 @@ public:
   [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026GiftExchange gift_exchange() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026GiftExchange>("gift_exchange"); }
   [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026SeasonOfGiving season_of_giving() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026SeasonOfGiving>("season_of_giving"); }
   [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026WinterVacation winter_vacation() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026WinterVacation>("winter_vacation"); }
+  [[nodiscard]] PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026FestiveFrenzy festive_frenzy() const { return object_at<PlayerResponsePlayerStatsBedwarsSeasonalChristmas2026FestiveFrenzy>("festive_frenzy"); }
 };
 
 class PlayerResponsePlayerStatsBedwarsSeasonalChristmas : public JsonView {
