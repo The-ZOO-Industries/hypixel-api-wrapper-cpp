@@ -139790,6 +139790,8 @@ public:
   [[nodiscard]] JsonView galateas_might() const { return at("galateas_might"); }
   [[nodiscard]] JsonView toggle_axe_toss() const { return at("toggle_axe_toss"); }
   [[nodiscard]] JsonView toggle_galateas_might() const { return at("toggle_galateas_might"); }
+  [[nodiscard]] JsonView damage_boost() const { return at("damage_boost"); }
+  [[nodiscard]] JsonView toggle_damage_boost() const { return at("toggle_damage_boost"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidSkillTreeNodesForaging4 : public JsonView {
