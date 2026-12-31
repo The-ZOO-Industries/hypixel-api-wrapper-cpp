@@ -124669,6 +124669,8 @@ public:
   [[nodiscard]] JsonView poochtergeist_120() const { return at("poochtergeist_120"); }
   [[nodiscard]] JsonView riftstalker_bloodfiend_1() const { return at("riftstalker_bloodfiend_1"); }
   [[nodiscard]] JsonView voidgloom_seraph_2() const { return at("voidgloom_seraph_2"); }
+  [[nodiscard]] JsonView tarantula_beast_4() const { return at("tarantula_beast_4"); }
+  [[nodiscard]] JsonView sven_packmaster_3() const { return at("sven_packmaster_3"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryMilestone : public JsonView {
@@ -134336,6 +134338,7 @@ public:
   [[nodiscard]] JsonView mutant_tarantula() const { return at("mutant_tarantula"); }
   [[nodiscard]] JsonView restless_spirit() const { return at("restless_spirit"); }
   [[nodiscard]] JsonView poochtergeist() const { return at("poochtergeist"); }
+  [[nodiscard]] JsonView tarantula_beast() const { return at("tarantula_beast"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsKills : public JsonView {
