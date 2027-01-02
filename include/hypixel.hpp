@@ -3449,6 +3449,7 @@ class PlayerResponsePlayerMonthlycrates92026;
 class PlayerResponsePlayerMonthlycrates102026;
 class PlayerResponsePlayerMonthlycrates112026;
 class PlayerResponsePlayerMonthlycrates122026;
+class PlayerResponsePlayerMonthlycrates12027;
 class PlayerResponsePlayerMonthlycrates;
 class PlayerResponsePlayerDmcrates102019;
 class PlayerResponsePlayerAdventRewards2019;
@@ -85360,6 +85361,17 @@ public:
   [[nodiscard]] JsonView MVP_PLUS() const { return at("MVP_PLUS"); }
 };
 
+class PlayerResponsePlayerMonthlycrates12027 : public JsonView {
+public:
+  using JsonView::JsonView;
+
+  [[nodiscard]] JsonView MVP_PLUS() const { return at("MVP_PLUS"); }
+  [[nodiscard]] JsonView MVP() const { return at("MVP"); }
+  [[nodiscard]] JsonView VIP_PLUS() const { return at("VIP_PLUS"); }
+  [[nodiscard]] JsonView VIP() const { return at("VIP"); }
+  [[nodiscard]] JsonView NORMAL() const { return at("NORMAL"); }
+};
+
 class PlayerResponsePlayerMonthlycrates : public JsonView {
 public:
   using JsonView::JsonView;
@@ -85490,6 +85502,7 @@ public:
   [[nodiscard]] PlayerResponsePlayerMonthlycrates102026 _10_2026() const { return object_at<PlayerResponsePlayerMonthlycrates102026>("10-2026"); }
   [[nodiscard]] PlayerResponsePlayerMonthlycrates112026 _11_2026() const { return object_at<PlayerResponsePlayerMonthlycrates112026>("11-2026"); }
   [[nodiscard]] PlayerResponsePlayerMonthlycrates122026 _12_2026() const { return object_at<PlayerResponsePlayerMonthlycrates122026>("12-2026"); }
+  [[nodiscard]] PlayerResponsePlayerMonthlycrates12027 _1_2027() const { return object_at<PlayerResponsePlayerMonthlycrates12027>("1-2027"); }
 };
 
 class PlayerResponsePlayerDmcrates102019 : public JsonView {
@@ -122273,6 +122286,9 @@ public:
   [[nodiscard]] JsonView powder_spent_non_refundable_gemstone_3() const { return at("powder_spent_non_refundable_gemstone_3"); }
   [[nodiscard]] JsonView powder_spent_non_refundable_gemstone_4() const { return at("powder_spent_non_refundable_gemstone_4"); }
   [[nodiscard]] JsonView powder_spent_non_refundable_gemstone_5() const { return at("powder_spent_non_refundable_gemstone_5"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_mithril_3() const { return at("powder_spent_non_refundable_mithril_3"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_mithril_4() const { return at("powder_spent_non_refundable_mithril_4"); }
+  [[nodiscard]] JsonView powder_spent_non_refundable_mithril_5() const { return at("powder_spent_non_refundable_mithril_5"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryKills : public JsonView {
@@ -124671,6 +124687,7 @@ public:
   [[nodiscard]] JsonView voidgloom_seraph_2() const { return at("voidgloom_seraph_2"); }
   [[nodiscard]] JsonView tarantula_beast_4() const { return at("tarantula_beast_4"); }
   [[nodiscard]] JsonView sven_packmaster_3() const { return at("sven_packmaster_3"); }
+  [[nodiscard]] JsonView follower_soul_5() const { return at("follower_soul_5"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidBestiaryMilestone : public JsonView {
@@ -134339,6 +134356,7 @@ public:
   [[nodiscard]] JsonView restless_spirit() const { return at("restless_spirit"); }
   [[nodiscard]] JsonView poochtergeist() const { return at("poochtergeist"); }
   [[nodiscard]] JsonView tarantula_beast() const { return at("tarantula_beast"); }
+  [[nodiscard]] JsonView follower_soul() const { return at("follower_soul"); }
 };
 
 class SkyblockProfileV2ResponseProfileMembersUuidPlayerStatsKills : public JsonView {
